@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import CategoryButton from './components/CategoryButton.tsx'
 import TableCard from './components/TableCard.tsx'
+import ThemeToggle from './components/ThemeToggle.tsx'
 import { tables, type Category } from './data/tables.ts'
 import './App.css'
 
@@ -17,7 +18,10 @@ export default function App() {
 
   return (
     <main>
-      <h1>Магазин столов</h1>
+      <header className="header">
+        <h1>Магазин столов</h1>
+        <ThemeToggle />
+      </header>
       <div className="categories">
         {filters.map((item) => (
           <CategoryButton
