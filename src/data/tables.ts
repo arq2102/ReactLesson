@@ -1,7 +1,9 @@
+export type Category = 'Обеденный' | 'Письменный' | 'Журнальный' | 'Компьютерный' | 'Раскладной'
+
 export type Table = {
   id: number
   name: string
-  category: 'Обеденный' | 'Письменный' | 'Журнальный' | 'Компьютерный' | 'Раскладной'
+  category: Category
   material: string
   /** Размеры в сантиметрах */
   size: { width: number; depth: number; height: number }

@@ -21,6 +21,33 @@ h1 {
   font-size: 24px;
 }
 
+/* На телефоне кнопки листаются пальцем в одну строку */
+.categories {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  margin-bottom: 12px;
+}
+
+.category-button {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #d6d3cc;
+  border-radius: 999px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.category-button[aria-pressed='true'] {
+  border-color: #222;
+  background: #222;
+  color: #fff;
+}
+
 .catalog {
   display: grid;
   grid-template-columns: 1fr;
@@ -75,6 +102,11 @@ h1 {
 
   h1 {
     font-size: 32px;
+  }
+
+  .categories {
+    flex-wrap: wrap;
+    margin-bottom: 16px;
   }
 
   .catalog {
