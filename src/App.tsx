@@ -1,5 +1,5 @@
-import TableCard from './components/TableCard.jsx'
-import { tables } from './data/tables.js'
+import TableCard from './components/TableCard.tsx'
+import { tables } from './data/tables.ts'
 import './App.css'
 
 export default function App() {

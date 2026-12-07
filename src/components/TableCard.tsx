@@ -1,10 +1,16 @@
+import type { Table } from '../data/tables.ts'
+
+type TableCardProps = {
+  table: Table
+}
+
 const priceFormat = new Intl.NumberFormat('ru-RU', {
   style: 'currency',
   currency: 'RUB',
   maximumFractionDigits: 0,
 })
 
-export default function TableCard({ table }) {
+export default function TableCard({ table }: TableCardProps) {
   const { name, category, material, size, price, color, inStock, description } = table
 
   return (

@@ -1,5 +1,19 @@
+export type Table = {
+  id: number
+  name: string
+  category: 'Обеденный' | 'Письменный' | 'Журнальный' | 'Компьютерный' | 'Раскладной'
+  material: string
+  /** Размеры в сантиметрах */
+  size: { width: number; depth: number; height: number }
+  /** Цена в рублях */
+  price: number
+  color: string
+  inStock: boolean
+  description: string
+}
+
 // Демо-данные: цены, размеры и названия вымышленные
-export const tables = [
+export const tables: Table[] = [
   {
     id: 1,
     name: 'Стол обеденный «Дубрава»',
